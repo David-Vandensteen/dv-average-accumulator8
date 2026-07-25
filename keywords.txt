@@ -1,0 +1,6 @@
+DV_AverageAccumulator8	KEYWORD1
+
+getValue	KEYWORD2
+getCount KEYWORD2
+reset KEYWORD2
+add KEYWORD2
