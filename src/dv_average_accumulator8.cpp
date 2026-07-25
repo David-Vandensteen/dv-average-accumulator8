@@ -17,6 +17,12 @@ uint8_t DV_AverageAccumulator8::add(uint8_t input) {
   const uint16_t inputQ8 = ((uint16_t)input) << 8;
   _count++;
 
+  if (_count == 0) {
+    _value = inputQ8;
+    _count = 1;
+    return getValue();
+  }
+
   if (_count == 1) {
     _value = inputQ8;
     return getValue();
